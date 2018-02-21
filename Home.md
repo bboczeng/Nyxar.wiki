@@ -1,8 +1,8 @@
 Welcome to the nyxar wiki!
 
-# How to Install
+## How to Install
 
 
-# How to Use
+## How to Use
 
 
