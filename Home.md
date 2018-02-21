@@ -5,4 +5,5 @@ Welcome to the nyxar wiki!
 
 ## How to Use
 
+## API Reference
 
